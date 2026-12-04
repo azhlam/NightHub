@@ -14,7 +14,7 @@ local SESSION_FILE = "AzhLam_KeySession_v1.json"
 
 local function runMainScript()
 	-- Gắn code chính của hub vào đây, ví dụ:
-	-- loadstring(game:HttpGet("LINK_SCRIPT_CHINH"))()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru751/scriptdz/refs/heads/main/NighthubBF.lua"))()
 end
 
 local function hasFileApi()
